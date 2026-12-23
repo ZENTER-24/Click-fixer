@@ -9,11 +9,11 @@ class $modify(ClickFixer, PlayLayer) {
         int cooldown = 0;
     };
 
-    bool handleButton(bool down, int button, bool isPlayer1) {
+    void handleButton(bool down, int button, bool isPlayer1) {
         if (down) {
             m_fields->framesSinceClick = 0;
         }
-        return PlayLayer::handleButton(down, button, isPlayer1);
+        GJBaseGameLayer::handleButton(down, button, isPlayer1);
     }
 
     void postUpdate(float dt) {
