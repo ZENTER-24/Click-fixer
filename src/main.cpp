@@ -96,7 +96,8 @@ class $modify(ClickFixerMenu, MenuLayer) {
             spr, this, menu_selector(ClickFixerMenu::onClickFixer));
 
         auto menu = CCMenu::create();
-        menu->setPosition({35, 35});
+        auto winSize = CCDirector::get()->getWinSize();
+menu->setPosition({35, winSize.height - 35});
         menu->addChild(btn);
         this->addChild(menu);
         return true;
