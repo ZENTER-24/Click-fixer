@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": { "android": "2.2091" },
+    "id": "zenter24.click-fixer",
+    "name": "Click Fixer",
+    "version": "v1.0.0",
+    "developer": "ZENTER-24",
+    "description": "Te arregla el click si fallas por pocos frames.",
+    "settings": {
+        "level": {
+            "type": "int",
+            "name": "Nivel de ayuda",
+            "description": "1 = 2 frames, 2 = 4 frames, 3 = 8 frames",
+            "default": 1,
+            "min": 0,
+            "max": 3
+        }
+    }
+}
