@@ -125,7 +125,7 @@ protected:
 public:
     static ClickFixerPopup* create() {
         auto ret = new ClickFixerPopup();
-        if (ret->initAnchored(340.f, 230.f)) {
+        if (ret->init(340.f, 230.f)) {
             ret->autorelease();
             return ret;
         }
